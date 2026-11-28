@@ -1,3 +1,5 @@
+> **Archived.** This repository is no longer maintained. It remains available read-only.
+
 # Lerobot Dataset Validator
 
 A lightweight library for validating lerobot dataset metadata and annotations, and computing GCP upload paths.
